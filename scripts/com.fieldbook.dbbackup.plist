@@ -8,11 +8,11 @@
   <key>ProgramArguments</key>
   <array>
     <string>/Users/asan/.local/share/mise/shims/node</string>
-    <string>/Users/asan/workspace/personnal/fieldbook/scripts/backup-db.cjs</string>
+    <string>/Users/asan/workspace/personal/fieldbook/scripts/backup-db.cjs</string>
   </array>
 
   <key>WorkingDirectory</key>
-  <string>/Users/asan/workspace/personnal/fieldbook</string>
+  <string>/Users/asan/workspace/personal/fieldbook</string>
 
   <!-- Runs once a day at 09:00. If the Mac is asleep or off at that time,
        launchd runs it as soon as possible after wake/login instead of
@@ -29,8 +29,8 @@
   <true/>
 
   <key>StandardOutPath</key>
-  <string>/Users/asan/workspace/personnal/fieldbook/backups/backup.log</string>
+  <string>/Users/asan/workspace/personal/fieldbook/backups/backup.log</string>
   <key>StandardErrorPath</key>
-  <string>/Users/asan/workspace/personnal/fieldbook/backups/backup.log</string>
+  <string>/Users/asan/workspace/personal/fieldbook/backups/backup.log</string>
 </dict>
 </plist>
